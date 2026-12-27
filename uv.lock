@@ -6110,16 +6110,16 @@ wheels = [
 
 [[package]]
 name = "sigmaepsilon-core"
-version = "1.3.0"
+version = "1.4.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "appdirs" },
     { name = "six" },
     { name = "toml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b4/2d/91a9c5c4cba9dde41a969769d00a765dd0b6f68db6af4952907e365e80d0/sigmaepsilon_core-1.3.0.tar.gz", hash = "sha256:bfafc7d64353bf31fbc70f6788a2c2c3c297e2ee40ad4eec3b2c22438648a95a", size = 28961, upload-time = "2026-10-31T09:01:53.562Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3e/0d/9277926c8c6031b2235aac4cf1baefae7fa718371bb74b4e8597788a3c66/sigmaepsilon_core-1.4.1.tar.gz", hash = "sha256:2d924d0d379bab60c40de35c891c890273dee72342326ad4906b3b8053e909e5", size = 29697, upload-time = "2026-12-25T20:18:52.654Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/eb/5b/6660948e3d2d4edd938cf1da9cb576aa571abf1884898235071735248ab6/sigmaepsilon_core-1.3.0-py3-none-any.whl", hash = "sha256:e052cab006f5bf66e2a88d22bb26ef34e5cc042fccac09c73c7c5286d2985db1", size = 34152, upload-time = "2026-10-31T09:01:52.507Z" },
+    { url = "https://files.pythonhosted.org/packages/79/7f/f29549fc1c87d32d9e5def1e929418bfefbf8e38b91652727cb4608e17b4/sigmaepsilon_core-1.4.1-py3-none-any.whl", hash = "sha256:4d1f1f4ec2261f9549fe959caf0901e0e74c2026d2b58de2f6c8165d5aea9469", size = 35200, upload-time = "2026-12-25T20:18:51.896Z" },
 ]
 
 [[package]]
@@ -6136,11 +6136,10 @@ wheels = [
 
 [[package]]
 name = "sigmaepsilon-math"
-version = "2.6.0"
+version = "2.9.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "awkward" },
-    { name = "numba" },
     { name = "numpy", version = "2.2.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.11.*'" },
     { name = "numpy", version = "2.5.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
@@ -6153,14 +6152,14 @@ dependencies = [
     { name = "sympy" },
     { name = "zipp" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/6a/d1/ea7faf70f7565231a65d692eaf8c2adc1541be583303d2d7804ba1518640/sigmaepsilon_math-2.6.0.tar.gz", hash = "sha256:98bfca32296d63870228e037027c13e87a7c3542aa8c95c8810030fb47f91c2a", size = 85435, upload-time = "2026-10-31T09:09:27.544Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c1/2f/a06eb7f2c116d96553cd37e7186df12e40418f0d02410f0179ff70500706/sigmaepsilon_math-2.9.0.tar.gz", hash = "sha256:56bd44430c5bb7edbba56228e1a2826494009a933cda1f415e627c9c19d0a04e", size = 101459, upload-time = "2026-11-18T23:21:51.322Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f4/08/d215e8c9aba478ac28b635a6f45c187d2b3951a0e16bc6c9733e4ca3bb6f/sigmaepsilon_math-2.6.0-py3-none-any.whl", hash = "sha256:76162f510203a7274e594e9805dda576eba26fac7dcf5ef5d9452c78a5db54d7", size = 111477, upload-time = "2026-10-31T09:09:26.392Z" },
+    { url = "https://files.pythonhosted.org/packages/b4/a9/927214f01c362c5f6eed9720e719c5289e3851b30ead4f094cdccd6c0ec9/sigmaepsilon_math-2.9.0-py3-none-any.whl", hash = "sha256:869866456e1d9f76d9daf289a64760f8771de24ad8da0d5e718e8fdd3c899f4e", size = 131377, upload-time = "2026-11-18T23:21:49.986Z" },
 ]
 
 [[package]]
 name = "sigmaepsilon-mesh"
-version = "3.3.0"
+version = "3.8.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "awkward" },
@@ -6170,6 +6169,7 @@ dependencies = [
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.11.*'" },
     { name = "numpy", version = "2.5.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "packaging" },
+    { name = "pydantic" },
     { name = "scipy", version = "1.15.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
     { name = "scipy", version = "1.17.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.11.*'" },
     { name = "scipy", version = "1.18.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
@@ -6179,15 +6179,16 @@ dependencies = [
     { name = "sigmaepsilon-deepdict" },
     { name = "sigmaepsilon-math" },
     { name = "sympy" },
+    { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/09/c1/ca3a71c370f44ecb3c2eb48c4e0b2e5b49bd79d69e52b1354f495327f8cc/sigmaepsilon_mesh-3.3.0.tar.gz", hash = "sha256:b399a29e19f61fed18126101cc5730dd139118ebe69407cd1aeae43190a258e3", size = 18083973, upload-time = "2026-10-31T14:41:57.664Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/26/fc/81ef2d760df1b5f07fa6ae49afe10c462b38778e017f5b094e727fe6be17/sigmaepsilon_mesh-3.8.0.tar.gz", hash = "sha256:f4ee7216e5c18efaff428d4b49678db7de1dd4a027ebdf6e9b8cb48d25de61e2", size = 19945576, upload-time = "2026-12-27T15:47:19.62Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/35/43/796bfe9945614e35b055561880d96d6227db48b0bd5235a25d6eac1ec8aa/sigmaepsilon_mesh-3.3.0-py3-none-any.whl", hash = "sha256:1b242f580f59933aef643a1ed96923a009774125902114c661f67d5b6ba2601e", size = 180483, upload-time = "2026-10-31T14:41:55.888Z" },
+    { url = "https://files.pythonhosted.org/packages/93/d3/0b8c6c88b3982c7516cd995ab800dbd3895e0fc3d0bca3e02385e260c2c2/sigmaepsilon_mesh-3.8.0-py3-none-any.whl", hash = "sha256:fc326bbf99b0227973df78a7155113d88b2fe7052cd473d19ce50eebf713cc4d", size = 234995, upload-time = "2026-12-27T15:47:17.932Z" },
 ]
 
 [[package]]
 name = "sigmaepsilon-solid-fourier"
-version = "2.4.0"
+version = "2.5.0"
 source = { editable = "." }
 dependencies = [
     { name = "numba" },
@@ -6266,7 +6267,7 @@ requires-dist = [
     { name = "pydantic", specifier = ">=2.0.2" },
     { name = "sigmaepsilon-deepdict", specifier = ">=3.1.0" },
     { name = "sigmaepsilon-math", specifier = ">=2.6.0" },
-    { name = "sigmaepsilon-mesh", specifier = ">=3.3.0" },
+    { name = "sigmaepsilon-mesh", specifier = ">=3.3.0,<4.0.0" },
     { name = "sigmaepsilon-solid-material", specifier = ">=1.2.0" },
 ]
 

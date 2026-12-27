@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "sigmaepsilon.solid.fourier"
-version = "2.4.0"
+version = "2.5.0"
 description = "Fourier solutions of some plate and beam bending problems in Python"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -29,7 +29,7 @@ keywords = [
 dependencies = [
     "sigmaepsilon-deepdict>=3.1.0",
     "sigmaepsilon-math>=2.6.0",
-    "sigmaepsilon-mesh>=3.3.0",
+    "sigmaepsilon-mesh>=3.3.0,<4.0.0",
     "sigmaepsilon-solid-material>=1.2.0",
     "numpy>=1.24",
     "numba>=0.57",
