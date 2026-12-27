@@ -5,10 +5,11 @@ All notable changes to this project will be documented in this file. If you are 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [2.5.0]
 
 ### Changed
 
+- `sigmaepsilon.mesh` is capped below 4.0 (`>=3.3.0,<4.0.0`), because its 4.0 release changes the data model. The library is tested against `sigmaepsilon.mesh` 3.8.
 - The documentation is written in MyST Markdown instead of reStructuredText, and the notebooks are rendered with MyST-NB instead of nbsphinx.
 - The user guide is split into separate pages for setting up the domains, specifying boundary conditions and linear static analysis, all of it living in the `user_guide` folder.
 - The API reference uses `autosummary`, with a separate page for every class, and type hints are shown in the descriptions of the parameters (#17).
